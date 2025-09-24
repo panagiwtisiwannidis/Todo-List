@@ -1,0 +1,616 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6E9C90AB2E840BA800350385 /* SwipeCellKit in Frameworks */ = {isa = PBXBuildFile; productRef = 6E9C90AA2E840BA800350385 /* SwipeCellKit */; };
+		6E9C90AD2E840BAF00350385 /* DynamicColor in Frameworks */ = {isa = PBXBuildFile; productRef = 6E9C90AC2E840BAF00350385 /* DynamicColor */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6E9C907E2E8406EB00350385 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E9C905C2E8406E700350385 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6E9C90632E8406E700350385;
+			remoteInfo = "Todo-List app";
+		};
+		6E9C90882E8406EB00350385 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E9C905C2E8406E700350385 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6E9C90632E8406E700350385;
+			remoteInfo = "Todo-List app";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		6E9C90642E8406E700350385 /* Todo-List-app.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Todo-List-app.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E9C907D2E8406EB00350385 /* Todo-List-appTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Todo-List-appTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E9C90872E8406EB00350385 /* Todo-List-appUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Todo-List-appUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6E9C90662E8406E700350385 /* Todo-List app */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Todo-List app";
+			sourceTree = "<group>";
+		};
+		6E9C90802E8406EB00350385 /* Todo-List appTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Todo-List appTests";
+			sourceTree = "<group>";
+		};
+		6E9C908A2E8406EB00350385 /* Todo-List appUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Todo-List appUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6E9C90612E8406E700350385 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E9C90AD2E840BAF00350385 /* DynamicColor in Frameworks */,
+				6E9C90AB2E840BA800350385 /* SwipeCellKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E9C907A2E8406EB00350385 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E9C90842E8406EB00350385 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6E9C905B2E8406E700350385 = {
+			isa = PBXGroup;
+			children = (
+				6E9C90662E8406E700350385 /* Todo-List app */,
+				6E9C90802E8406EB00350385 /* Todo-List appTests */,
+				6E9C908A2E8406EB00350385 /* Todo-List appUITests */,
+				6E9C90A92E840BA800350385 /* Frameworks */,
+				6E9C90652E8406E700350385 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6E9C90652E8406E700350385 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6E9C90642E8406E700350385 /* Todo-List-app.app */,
+				6E9C907D2E8406EB00350385 /* Todo-List-appTests.xctest */,
+				6E9C90872E8406EB00350385 /* Todo-List-appUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6E9C90A92E840BA800350385 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6E9C90632E8406E700350385 /* Todo-List-app */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E9C90902E8406EB00350385 /* Build configuration list for PBXNativeTarget "Todo-List-app" */;
+			buildPhases = (
+				6E9C90602E8406E700350385 /* Sources */,
+				6E9C90612E8406E700350385 /* Frameworks */,
+				6E9C90622E8406E700350385 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6E9C90662E8406E700350385 /* Todo-List app */,
+			);
+			name = "Todo-List-app";
+			packageProductDependencies = (
+				6E9C90AA2E840BA800350385 /* SwipeCellKit */,
+				6E9C90AC2E840BAF00350385 /* DynamicColor */,
+			);
+			productName = "Todo-List app";
+			productReference = 6E9C90642E8406E700350385 /* Todo-List-app.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6E9C907C2E8406EB00350385 /* Todo-List-appTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E9C90952E8406EB00350385 /* Build configuration list for PBXNativeTarget "Todo-List-appTests" */;
+			buildPhases = (
+				6E9C90792E8406EB00350385 /* Sources */,
+				6E9C907A2E8406EB00350385 /* Frameworks */,
+				6E9C907B2E8406EB00350385 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6E9C907F2E8406EB00350385 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6E9C90802E8406EB00350385 /* Todo-List appTests */,
+			);
+			name = "Todo-List-appTests";
+			packageProductDependencies = (
+			);
+			productName = "Todo-List appTests";
+			productReference = 6E9C907D2E8406EB00350385 /* Todo-List-appTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6E9C90862E8406EB00350385 /* Todo-List-appUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E9C90982E8406EB00350385 /* Build configuration list for PBXNativeTarget "Todo-List-appUITests" */;
+			buildPhases = (
+				6E9C90832E8406EB00350385 /* Sources */,
+				6E9C90842E8406EB00350385 /* Frameworks */,
+				6E9C90852E8406EB00350385 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6E9C90892E8406EB00350385 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6E9C908A2E8406EB00350385 /* Todo-List appUITests */,
+			);
+			name = "Todo-List-appUITests";
+			packageProductDependencies = (
+			);
+			productName = "Todo-List appUITests";
+			productReference = 6E9C90872E8406EB00350385 /* Todo-List-appUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6E9C905C2E8406E700350385 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					6E9C90632E8406E700350385 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					6E9C907C2E8406EB00350385 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 6E9C90632E8406E700350385;
+					};
+					6E9C90862E8406EB00350385 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 6E9C90632E8406E700350385;
+					};
+				};
+			};
+			buildConfigurationList = 6E9C905F2E8406E700350385 /* Build configuration list for PBXProject "Todo-List-app" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6E9C905B2E8406E700350385;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6E9C90A72E840AC200350385 /* XCRemoteSwiftPackageReference "SwipeCellKit" */,
+				6E9C90A82E840ACF00350385 /* XCRemoteSwiftPackageReference "DynamicColor" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6E9C90652E8406E700350385 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6E9C90632E8406E700350385 /* Todo-List-app */,
+				6E9C907C2E8406EB00350385 /* Todo-List-appTests */,
+				6E9C90862E8406EB00350385 /* Todo-List-appUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6E9C90622E8406E700350385 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E9C907B2E8406EB00350385 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E9C90852E8406EB00350385 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6E9C90602E8406E700350385 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E9C90792E8406EB00350385 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E9C90832E8406EB00350385 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6E9C907F2E8406EB00350385 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6E9C90632E8406E700350385 /* Todo-List-app */;
+			targetProxy = 6E9C907E2E8406EB00350385 /* PBXContainerItemProxy */;
+		};
+		6E9C90892E8406EB00350385 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6E9C90632E8406E700350385 /* Todo-List-app */;
+			targetProxy = 6E9C90882E8406EB00350385 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6E9C90912E8406EB00350385 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8H368NWK48;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Todo-List app/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.panosioann.Todo-List-app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6E9C90922E8406EB00350385 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8H368NWK48;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Todo-List app/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.panosioann.Todo-List-app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6E9C90932E8406EB00350385 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 8H368NWK48;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6E9C90942E8406EB00350385 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 8H368NWK48;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6E9C90962E8406EB00350385 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8H368NWK48;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.panosioann.Todo-List-appTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Todo-List-app.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Todo-List-app";
+			};
+			name = Debug;
+		};
+		6E9C90972E8406EB00350385 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8H368NWK48;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.panosioann.Todo-List-appTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Todo-List-app.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Todo-List-app";
+			};
+			name = Release;
+		};
+		6E9C90992E8406EB00350385 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8H368NWK48;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.panosioann.Todo-List-appUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Todo-List app";
+			};
+			name = Debug;
+		};
+		6E9C909A2E8406EB00350385 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8H368NWK48;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.panosioann.Todo-List-appUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Todo-List app";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6E9C905F2E8406E700350385 /* Build configuration list for PBXProject "Todo-List-app" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E9C90932E8406EB00350385 /* Debug */,
+				6E9C90942E8406EB00350385 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6E9C90902E8406EB00350385 /* Build configuration list for PBXNativeTarget "Todo-List-app" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E9C90912E8406EB00350385 /* Debug */,
+				6E9C90922E8406EB00350385 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6E9C90952E8406EB00350385 /* Build configuration list for PBXNativeTarget "Todo-List-appTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E9C90962E8406EB00350385 /* Debug */,
+				6E9C90972E8406EB00350385 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6E9C90982E8406EB00350385 /* Build configuration list for PBXNativeTarget "Todo-List-appUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E9C90992E8406EB00350385 /* Debug */,
+				6E9C909A2E8406EB00350385 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6E9C90A72E840AC200350385 /* XCRemoteSwiftPackageReference "SwipeCellKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwipeCellKit/SwipeCellKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.7.1;
+			};
+		};
+		6E9C90A82E840ACF00350385 /* XCRemoteSwiftPackageReference "DynamicColor" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/yannickl/DynamicColor";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6E9C90AA2E840BA800350385 /* SwipeCellKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6E9C90A72E840AC200350385 /* XCRemoteSwiftPackageReference "SwipeCellKit" */;
+			productName = SwipeCellKit;
+		};
+		6E9C90AC2E840BAF00350385 /* DynamicColor */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6E9C90A82E840ACF00350385 /* XCRemoteSwiftPackageReference "DynamicColor" */;
+			productName = DynamicColor;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6E9C905C2E8406E700350385 /* Project object */;
+}
